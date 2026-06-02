@@ -1,0 +1,12 @@
+[
+    { "id": 1, "name": "Sneakers 1", "img": "https://res.cloudinary.com/dfrayeq4q/image/upload/v1780387256/399699ea766093d780f9c87548a4a9a1_copuqf.jpg", "inCart": false
+    },
+    { "id": 2, "name": "Sneakers 2", "img": "https://res.cloudinary.com/dfrayeq4q/image/upload/v1780387257/88ce9a66aa47a83855753b4c68a9a88d_fnpwbk.jpg", "inCart": false
+    },
+    { "id": 3, "name": "Sneakers 3", "img": "https://res.cloudinary.com/dfrayeq4q/image/upload/v1780387257/f98f6deb213b645281a01b5b06d6c664_mx2ncj.jpg", "inCart": false
+    },
+    { "id": 4, "name": "Sneakers 4", "img": "https://res.cloudinary.com/dfrayeq4q/image/upload/v1780387257/194161dd3e2413c5fb2d44e7b628dccf_b2awh2.jpg", "inCart": false
+    },
+    { "id": 5, "name": "Sneakers 5", "img": "https://res.cloudinary.com/dfrayeq4q/image/upload/v1780387257/7ab320ad6c1413d8b2643ba9eec77bee_xjbyyg.jpg", "inCart": false
+    }
+]

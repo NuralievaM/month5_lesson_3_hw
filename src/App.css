@@ -1,0 +1,14 @@
+body {
+    background-color: #282c34;
+}
+
+h2 {
+    text-align: center;
+    color: #fff;
+}
+
+.products {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
